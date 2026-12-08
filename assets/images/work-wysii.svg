@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+  <linearGradient id="wwchrome" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#CBD5E1"/><stop offset="1" stop-color="#64748B"/>
+  </linearGradient>
+  <linearGradient id="wwchromeV" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#F8FAFC"/><stop offset=".5" stop-color="#94A3B8"/><stop offset="1" stop-color="#475569"/>
+  </linearGradient>
+  <linearGradient id="wwsteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#334155"/><stop offset=".6" stop-color="#1E293B"/><stop offset="1" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="wwbg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0D111A"/><stop offset="1" stop-color="#07090E"/>
+  </linearGradient>
+  <linearGradient id="wwrim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#64748B"/><stop offset=".25" stop-color="#F1F5F9"/><stop offset=".5" stop-color="#94A3B8"/><stop offset=".75" stop-color="#E2E8F0"/><stop offset="1" stop-color="#475569"/>
+  </linearGradient>
+  <linearGradient id="wwgold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F6E7B8"/><stop offset=".5" stop-color="#D4B26A"/><stop offset="1" stop-color="#8A6D2F"/>
+  </linearGradient>
+  <radialGradient id="wwglow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#BFD3EA" stop-opacity=".38"/><stop offset=".55" stop-color="#64748B" stop-opacity=".12"/><stop offset="1" stop-color="#07090E" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="wwgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M20 0H0V20" fill="none" stroke="#CBD5E1" stroke-opacity=".06" stroke-width="1"/>
+  </pattern>
+  <pattern id="wwgridL" width="100" height="100" patternUnits="userSpaceOnUse">
+    <rect width="100" height="100" fill="url(#wwgrid)"/>
+    <path d="M100 0H0V100" fill="none" stroke="#CBD5E1" stroke-opacity=".13" stroke-width="1"/>
+  </pattern>
+  <pattern id="wwhex" width="56" height="97" patternUnits="userSpaceOnUse">
+    <path d="M28 0 56 16.2V48.5L28 64.7 0 48.5V16.2Z M28 64.7V97" fill="none" stroke="#CBD5E1" stroke-opacity=".07" stroke-width="1"/>
+  </pattern>
+  <filter id="wwsoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="wwblur4" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+  
+</defs>
+<rect width="1600" height="1000" fill="#07090E"/>
+<rect x="40" y="40" width="1520" height="920" rx="26" fill="#0D111A" stroke="url(#wwrim)" stroke-width="2"/>
+<rect x="40" y="40" width="1520" height="64" rx="26" fill="#121724"/>
+<rect x="40" y="80" width="1520" height="24" fill="#121724"/>
+<path d="M40 104H1560" stroke="#CBD5E1" stroke-opacity=".18"/>
+<circle cx="78" cy="72" r="8" fill="#475569"/><circle cx="104" cy="72" r="8" fill="#64748B"/><circle cx="130" cy="72" r="8" fill="#94A3B8"/>
+<rect x="540.0" y="56" width="520" height="32" rx="16" fill="#07090E" stroke="#CBD5E1" stroke-opacity=".16"/>
+<text x="800.0" y="78" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" fill="#94A3B8">albaits / natural-air-filter</text>
+<rect x="40" y="104" width="1520" height="856" fill="url(#wwhex)"/>
+<text x="100" y="180" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="38" font-weight="700" fill="url(#wwchrome)">Natural-Adsorbent Exhaust Filter</text>
+<text x="100" y="214" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" fill="#94A3B8">RAIN-TREE (TREMBESI) LEAF CHARCOAL + EGGSHELL CaCO₃ · CO &amp; CO₂</text>
+<g>
+  <path d="M1274 140 L1254 70 L1286 70 L1300 120Z M1326 140 L1346 70 L1314 70 L1300 120Z" fill="#334155" stroke="#94A3B8" stroke-opacity=".5"/>
+  <circle cx="1300" cy="170" r="44" fill="url(#wwgold)" stroke="#F1F5F9" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="1300" cy="170" r="32" fill="none" stroke="#07090E" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 4"/>
+  <polygon points="1300.0,152.0 1304.7,163.5 1317.1,164.4 1307.6,172.5 1310.6,184.6 1300.0,178.0 1289.4,184.6 1292.4,172.5 1282.9,164.4 1295.3,163.5" fill="#07090E" fill-opacity=".45"/>
+  <text x="1364" y="164" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" fill="#F1F5F9" letter-spacing="2">GOLD · WYSII 2024</text>
+</g>
+<rect x="60" y="528" width="300" height="64" rx="32" fill="url(#wwchromeV)"/>
+<path d="M80 540H330" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="6"/>
+<circle cx="215" cy="434" r="19" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<text x="215" y="439" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#F1F5F9">CO₂</text>
+<circle cx="164" cy="468" r="16" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<text x="164" y="473" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#F1F5F9">CO</text>
+<circle cx="162" cy="466" r="12" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<text x="162" y="471" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#F1F5F9">CO₂</text>
+<circle cx="237" cy="426" r="13" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<text x="237" y="431" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#F1F5F9">CO</text>
+<circle cx="235" cy="494" r="13" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<text x="235" y="499" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#F1F5F9">CO₂</text>
+<circle cx="195" cy="476" r="21" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<text x="195" y="481" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#F1F5F9">CO</text>
+<circle cx="265" cy="456" r="22" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="159" cy="497" r="15" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="179" cy="431" r="15" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="313" cy="436" r="18" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="278" cy="454" r="17" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="163" cy="425" r="14" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="286" cy="458" r="15" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="267" cy="461" r="15" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="309" cy="483" r="14" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<circle cx="265" cy="467" r="21" fill="#475569" fill-opacity=".55" stroke="#94A3B8" stroke-opacity=".4"/>
+<rect x="360" y="380" width="520" height="360" rx="40" fill="#0D111A" stroke="url(#wwrim)" stroke-width="4"/>
+<rect x="384.0" y="400" width="112.0" height="320" rx="14" fill="#475569" stroke="#CBD5E1" stroke-opacity=".25"/>
+<text transform="translate(445.0 560.0) rotate(-90)" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#F1F5F9" letter-spacing="1.5">PRE-FILTER</text>
+<rect x="504.0" y="400" width="112.0" height="320" rx="14" fill="#1E293B" stroke="#CBD5E1" stroke-opacity=".25"/>
+<rect x="504.0" y="400" width="112.0" height="320" rx="14" fill="url(#wwhex)"/>
+<text transform="translate(565.0 560.0) rotate(-90)" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#F1F5F9" letter-spacing="1.5">RAIN-TREE LEAF ACTIVATED CHARCOAL</text>
+<rect x="624.0" y="400" width="112.0" height="320" rx="14" fill="#94A3B8" stroke="#CBD5E1" stroke-opacity=".25"/>
+<text transform="translate(685.0 560.0) rotate(-90)" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#F1F5F9" letter-spacing="1.5">EGGSHELL CaCO₃</text>
+<rect x="744.0" y="400" width="112.0" height="320" rx="14" fill="#334155" stroke="#CBD5E1" stroke-opacity=".25"/>
+<path d="M754.0 410V710" stroke="#94A3B8" stroke-opacity=".5"/><path d="M768.0 410V710" stroke="#94A3B8" stroke-opacity=".5"/><path d="M782.0 410V710" stroke="#94A3B8" stroke-opacity=".5"/><path d="M796.0 410V710" stroke="#94A3B8" stroke-opacity=".5"/><path d="M810.0 410V710" stroke="#94A3B8" stroke-opacity=".5"/><path d="M824.0 410V710" stroke="#94A3B8" stroke-opacity=".5"/><path d="M838.0 410V710" stroke="#94A3B8" stroke-opacity=".5"/>
+<text transform="translate(805.0 560.0) rotate(-90)" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#F1F5F9" letter-spacing="1.5">OUTLET MESH</text>
+<rect x="870" y="538" width="130" height="44" rx="22" fill="url(#wwchromeV)"/>
+<path d="M1010 520 q30 -12 60 0 t60 0" fill="none" stroke="#CBD5E1" stroke-opacity="0.70" stroke-width="3"/>
+<path d="M1010 546 q30 -12 60 0 t60 0" fill="none" stroke="#CBD5E1" stroke-opacity="0.58" stroke-width="3"/>
+<path d="M1010 572 q30 -12 60 0 t60 0" fill="none" stroke="#CBD5E1" stroke-opacity="0.46" stroke-width="3"/>
+<path d="M1010 598 q30 -12 60 0 t60 0" fill="none" stroke="#CBD5E1" stroke-opacity="0.34" stroke-width="3"/>
+<rect x="1150" y="300" width="370" height="420" rx="22" fill="url(#wwsteel)" stroke="#CBD5E1" stroke-opacity=".6"/>
+<text x="1180" y="344" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#94A3B8" letter-spacing="2">GAS ANALYZER READOUT</text>
+<text x="1180" y="410" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="16" fill="#CBD5E1">CO adsorbed</text>
+<text x="1180" y="468" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="56" font-weight="700" fill="url(#wwchrome)">100%</text>
+<path d="M1180 498H1490" stroke="#CBD5E1" stroke-opacity=".2"/>
+<text x="1180" y="540" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="16" fill="#CBD5E1">CO₂ (ppm)</text>
+<text x="1180" y="596" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="44" font-weight="700" fill="url(#wwchrome)">5000 → 1232</text>
+<text x="1180" y="690" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#94A3B8">Source: team abstract</text>
+<rect x="100" y="790" width="1420" height="130" rx="20" fill="#0D111A" stroke="#CBD5E1" stroke-opacity=".16"/>
+<text x="130" y="840" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#94A3B8" letter-spacing="2">INLET → ADSORPTION BED → OUTLET</text>
+<text x="130" y="884" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="20" fill="#CBD5E1">Best adsorbent in testing: activated charcoal from rain-tree leaves.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkNTlhYjdmZC0xYWUxLTRmN2YtOTNhMC1kMTEyYTg4NmYxNTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEt9CndiXt5L4i867yU6XZoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNDU2ZGRiNy1hYjBkLTQ4NGUtOGQ3Ni1lM2VkYWE4NzM3MjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2CPz6PnNREOTaSGTKN5fmAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDrg4+r0latkPea2hDDS+CNTz+BOFtm0lEExeI8rwmAikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJDT9YlKo5JXJ9ghEPRXnREAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDzVGeyiFzT16QklLr+wpcL1Cm7fvou1ffXVSJU8i2tiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSwIZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ1OWFiN2ZkLTFhZTEtNGY3Zi05M2EwLWQxMTJhODg2ZjE1MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNlYmUyM2ViLWJjOTEtNGJlMy1iMzY5LTI1MDcxNzk1Mjc4M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAOuDj6vSVq2Q95raEMNL4I1PP4E4W2bSUQTF4jyvCYCKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg6Qty9/t5w5SHcjIeHBhhbKxbFbBP9/My2T+o+K7geVmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggaRvzsHtnQ517ZtMXs3ntUR8GgArsEjqZEyJmAUt6BhF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEgJvh9H4PhSn6bXsZVkG1jGlo+InpMHwFhQEJzaqSo4kPAIxHq+rf3QuDCYz7/fwnV/de4J7bgbs2CDP7tczg8=</c2pa:manifest></metadata></svg>
