@@ -8,7 +8,7 @@ irsyad-portfolio/
 ├── about.html          About, quotes, technical skillset, tools, photography, activity gallery (lightbox)
 ├── awards.html         Achievements with the ORIGINAL certificate scans
 ├── resume.html         ATS resume + creative resume, download & print buttons
-├── css/style.css       All styling (theme variables at the top)
+├── css/style.css       All styling (dark theme variables at the top, light theme in section 22)
 ├── js/main.js          All interactivity + editable data (SITE, WORKS, CERTS, HEATMAP)
 ├── assets/images/      Photos (photo-*.jpg), certificate scans (cert-*.jpg) and reference artwork (.svg)
 ├── assets/fonts/       Comic Relief (SIL OFL), self-hosted for the playful creative resume
@@ -71,6 +71,9 @@ Tombol **Print / Save as PDF** di halaman Resume mencetak kedua resume dengan ra
 2. Klik **Add file → Upload files**, lalu seret **isi** folder `irsyad-portfolio/` (bukan foldernya). Pastikan `.nojekyll` ikut terunggah. Klik **Commit changes**.
 3. Buka **Settings → Pages → Build and deployment → Source: Deploy from a branch**, pilih `main` dan folder `/ (root)`, lalu **Save**.
 4. Tunggu 1–2 menit, lalu buka alamatnya.
+
+### Tema terang / gelap
+Tombol matahari/bulan di menu atas mengganti tema. Pilihan pengunjung diingat di browser masing-masing. Warna tema gelap ada di blok `:root` paling atas `css/style.css`; warna tema terang (abu-abu) ada di bagian `22. Theme toggle + light theme`, di blok `html[data-theme="light"]`.
 
 ### Catatan
 - Font Google (Space Grotesk, Inter, JetBrains Mono) butuh internet. Kalau gagal dimuat, website otomatis memakai font sistem dan tidak error.
