@@ -451,6 +451,41 @@ function initNavbar() {
   window.addEventListener('resize', () => { if (window.innerWidth > 920) setOpen(false); });
 }
 
+/* --------------------------------------------------------------------------
+   Theme (dark / light). The choice is remembered in this browser.
+   -------------------------------------------------------------------------- */
+const THEME_KEY = 'albaits-theme';
+function currentTheme() {
+  return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+}
+function applyTheme(theme, save) {
+  const root = document.documentElement;
+  root.setAttribute('data-theme', theme);
+  if (save) { try { window.localStorage.setItem(THEME_KEY, theme); } catch (e) { /* storage blocked */ } }
+  const meta = $('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', theme === 'light' ? '#D4D8DE' : '#07090E');
+  const label = theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme';
+  $$('[data-theme-toggle]').forEach((btn) => {
+    btn.setAttribute('aria-pressed', String(theme === 'light'));
+    btn.setAttribute('aria-label', label);
+    btn.setAttribute('title', label);
+  });
+  try { document.dispatchEvent(new CustomEvent('albaits:themechange', { detail: { theme } })); } catch (e) { /* old browser */ }
+}
+function initTheme() {
+  applyTheme(currentTheme(), false);
+  const root = document.documentElement;
+  let timer = 0;
+  $$('[data-theme-toggle]').forEach((btn) => btn.addEventListener('click', () => {
+    if (!prefersReducedMotion()) {
+      root.classList.add('theme-anim');
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => root.classList.remove('theme-anim'), 500);
+    }
+    applyTheme(currentTheme() === 'light' ? 'dark' : 'light', true);
+  }));
+}
+
 function initParticles() {
   const canvas = $('#particles');
   if (!canvas || !canvas.getContext) return;
@@ -458,6 +493,14 @@ function initParticles() {
   if (!ctx) return;
   let w = 0, h = 0, dpr = 1, particles = [], raf = 0, running = true;
   const reduced = prefersReducedMotion();
+  let dot = '226, 232, 240', link = '203, 213, 225';
+  function readInk() {
+    const cs = window.getComputedStyle(document.documentElement);
+    dot = (cs.getPropertyValue('--particle-rgb') || '').trim() || '226, 232, 240';
+    link = (cs.getPropertyValue('--particle-link-rgb') || '').trim() || '203, 213, 225';
+  }
+  readInk();
+  document.addEventListener('albaits:themechange', () => { readInk(); if (reduced) draw(); });
 
   function seed() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -489,7 +532,7 @@ function initParticles() {
       const alpha = p.a * (0.65 + 0.35 * Math.sin(p.tw));
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(226, 232, 240, ${alpha.toFixed(3)})`;
+      ctx.fillStyle = `rgba(${dot}, ${alpha.toFixed(3)})`;
       ctx.fill();
       if (p.node) nodes.push(p);
     }
@@ -499,7 +542,7 @@ function initParticles() {
         const dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y;
         const d2 = dx * dx + dy * dy;
         if (d2 < 170 * 170) {
-          ctx.strokeStyle = `rgba(203, 213, 225, ${(0.09 * (1 - Math.sqrt(d2) / 170)).toFixed(3)})`;
+          ctx.strokeStyle = `rgba(${link}, ${(0.09 * (1 - Math.sqrt(d2) / 170)).toFixed(3)})`;
           ctx.lineWidth = 0.6;
           ctx.beginPath(); ctx.moveTo(nodes[i].x, nodes[i].y); ctx.lineTo(nodes[j].x, nodes[j].y); ctx.stroke();
         }
@@ -933,7 +976,7 @@ function initPrint() {
    7. Boot
    -------------------------------------------------------------------------- */
 document.addEventListener('DOMContentLoaded', () => {
-  const steps = [initSocialLinks, initNavbar, initParticles, initSpotlight, initReveal, initTyping,
+  const steps = [initTheme, initSocialLinks, initNavbar, initParticles, initSpotlight, initReveal, initTyping,
     initCounters, initFilters, initWorkModals, initGallery, initHeatmap, initContactForm,
     initCopy, initBackToTop, initPhotoStack, initPrint];
   steps.forEach((fn) => {
