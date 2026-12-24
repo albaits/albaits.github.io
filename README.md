@@ -59,7 +59,7 @@ Semua tombol **Blogs ↗**, ikon, dan teks LinkedIn mengarah ke `https://www.lin
 
 ### 6. Mengganti CV PDF
 Timpa file di `assets/docs/` dengan **nama yang sama**:
-- `ATS-CV-Irsyad.pdf` (saat ini: CV asli kamu)
+- `ATS-CV-Irsyad.pdf` (saat ini: versi rapi satu halaman, isinya sama dengan ATS Resume di `resume.html`, urut dari yang terbaru)
 - `Creative-CV-Irsyad.pdf` (saat ini: hasil render dari Creative Resume versi santai di `resume.html`)
 
 Tombol **Print / Save as PDF** di halaman Resume mencetak kedua resume dengan rapi.
