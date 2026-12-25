@@ -9,7 +9,7 @@ irsyad-portfolio/
 ├── awards.html         Achievements with the ORIGINAL certificate scans
 ├── resume.html         ATS resume + creative resume, download & print buttons
 ├── css/style.css       All styling (dark theme variables at the top, light theme in section 22)
-├── js/main.js          All interactivity + editable data (SITE, WORKS, CERTS, HEATMAP)
+├── js/main.js          All interactivity + editable data (SITE, WORKS, CERTS, ACTIVITY)
 ├── assets/images/      Photos (photo-*.jpg), certificate scans (cert-*.jpg) and reference artwork (.svg)
 ├── assets/fonts/       Comic Relief (SIL OFL), self-hosted for the playful creative resume
 ├── assets/docs/        ATS-CV-Irsyad.pdf, Creative-CV-Irsyad.pdf, certificates/ (original PDFs)
@@ -50,9 +50,8 @@ Buka `index.html` dengan dua kali klik. Semua link memakai path relatif (`./`), 
 Di website tidak ada lagi label EDIT yang terlihat. Bagian berikut bisa kamu isi kapan saja:
 - **Peran kamu** di tiap karya: `js/main.js` → `WORKS` → `role`. Kalau dikosongkan, barisnya otomatis disembunyikan.
 - **Angka hasil Petroleague** (biaya, lead time, dan sebagainya): `js/main.js` → `WORKS.logistics.sections`.
-- **Angka 128 "Analyses & Commits"** di `index.html`.
 - **Tahun SMP (2019–2022) dan SD (2013–2019)** di kartu Pendidikan & Creative Resume: disimpulkan dari tahun masuk SMA, cek lagi.
-- **Data heatmap** (`HEATMAP.weeks` di `js/main.js`): 52 baris, tiap baris 7 angka 0–4 (Minggu→Sabtu).
+- **Heatmap GitHub** (`ACTIVITY` di `js/main.js`): jumlah commit repo ini diambil otomatis dari GitHub. `snapshot` hanya cadangan kalau GitHub tidak bisa diakses.
 
 ### 5. LinkedIn
 Semua tombol **Blogs ↗**, ikon, dan teks LinkedIn mengarah ke `https://www.linkedin.com/in/irsyad-albaits-910986408`. Kalau URL-nya berubah, jalankan **Replace in Files** untuk `irsyad-albaits-910986408` → slug barumu.
@@ -87,9 +86,9 @@ Tombol matahari/bulan di menu atas mengganti tema. Pilihan pengunjung diingat di
 1. **Preview**: double-click `index.html`. All paths are relative.
 2. **Photos**: profile photos are `photo-*.jpg` (overwrite them, keeping the names, at 1:1). Photography shots live in `assets/images/photos/` and activity photos are `gallery-*.jpg`. To add one, copy a `<button class="gallery-item …">` block in `about.html`.
 3. **Petroleague certificate**: add `assets/images/cert-petroleague.jpg`, switch `cert-placeholder.svg` to it in `awards.html`, then in `js/main.js → CERTS.petroleague` update `image` and `original` and delete `pending: true`.
-4. **Optional details**: no EDIT labels are shown on the site. You can add your role per work (`WORKS[*].role` in `js/main.js`, hidden when empty), Petroleague numbers, the 128 stat and real heatmap data.
+4. **Optional details**: no EDIT labels are shown on the site. You can add your role per work (`WORKS[*].role` in `js/main.js`, hidden when empty) and Petroleague numbers.
 5. **LinkedIn**: all links point to `linkedin.com/in/irsyad-albaits-910986408`.
 6. **CV PDFs**: overwrite `assets/docs/ATS-CV-Irsyad.pdf` and `assets/docs/Creative-CV-Irsyad.pdf`, keeping the same names.
 7. **GitHub Pages**: create `albaits.github.io` (or any repo), upload the folder **contents** including `.nojekyll`, then go to **Settings → Pages → Deploy from a branch → main / root**.
 
-Facts come from the CV PDF, the original certificates, the I2ASPO research paper (fish-bone biochar) and the WYSII team abstract. The heatmap data and the 128 stat are illustrative (step 4). Replace them with your own.
+Facts come from the CV PDF, the original certificates, the I2ASPO research paper (fish-bone biochar) and the WYSII team abstract. The heatmap and commit count are real commits to this repository, read from GitHub.
