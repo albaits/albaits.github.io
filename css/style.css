@@ -1092,3 +1092,8 @@ html[data-theme="light"] .legend i:nth-of-type(5) { background: #0F172A !importa
   .code-summary { grid-template-columns: minmax(0, 1fr); }
   .code-summary > * { min-width: 0; }
 }
+
+/* Repositories: the live one spans the row, planned ones are quieter and not clickable */
+.repo-card--main { grid-column: 1 / -1; min-height: 0; }
+.repo-card--planned { border-style: dashed; }
+.repo-card--planned:hover { transform: none; border-color: var(--border-metallic); }
