@@ -212,7 +212,7 @@ const HEATMAP = {
     '3214333', '2423231', '0133210', '1200432'
   ],
   tasks: {
-    gap: ['Academic tutoring session', 'Math & physics practice', 'Chemistry review', 'HTML/CSS/JS practice', 'Reading on materials science', 'English reading & writing'],
+    gap: ['Math & physics practice', 'Chemistry review', 'HTML/CSS/JS practice', 'Reading on materials science', 'English reading & writing'],
     campus: ['Python practice', 'AutoCAD 2D drafting', 'Autodesk Fusion 3D modeling', 'Calculus problem set', 'Physics problem set', 'Materials science reading', 'Git & GitHub practice', 'Portfolio web development'],
     teaching: ['ITS Mengajar lesson prep', 'Designing puzzle-based learning media'],
     business: ['Business case research', 'Logistics scenario modeling']
