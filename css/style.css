@@ -1097,3 +1097,32 @@ html[data-theme="light"] .legend i:nth-of-type(5) { background: #0F172A !importa
 .repo-card--main { grid-column: 1 / -1; min-height: 0; }
 .repo-card--planned { border-style: dashed; }
 .repo-card--planned:hover { transform: none; border-color: var(--border-metallic); }
+
+/* Experience: highlight the entry under the cursor.
+   Only for devices that really hover, so nothing gets stuck after a tap on a phone. */
+.tl-body { position: relative; }
+.tl-body::before {
+  content: ""; position: absolute; left: -20px; top: 4px; bottom: 0; width: 3px; border-radius: 3px;
+  background: linear-gradient(180deg, var(--silver-bright), var(--silver-dark));
+  opacity: 0; transform: scaleY(0); transform-origin: top; pointer-events: none;
+  transition: transform .45s var(--ease), opacity .3s var(--ease);
+}
+.tl-body h3 { transition: transform .45s var(--ease); }
+.tl-date, .tl-org, .tl-org .type, .tl-body p { transition: color .35s var(--ease); }
+.tl-date::before { transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  .tl-item:hover .tl-body::before { opacity: 1; transform: scaleY(1); }
+  .tl-item:hover .tl-body h3 { transform: translateX(8px); }
+  .tl-item:hover .tl-date,
+  .tl-item:hover .tl-org { color: var(--silver-bright); }
+  .tl-item:hover .tl-org .type,
+  .tl-item:hover .tl-body p { color: var(--silver-mid); }
+  .tl-item:hover .tl-date::before { transform: scale(1.3); box-shadow: 0 0 0 4px var(--bg-primary), 0 0 0 6px var(--border-metallic-hover); }
+}
+@media (hover: hover) and (pointer: fine) and (max-width: 920px) {
+  .tl-body::before { left: -12px; }
+  .tl-item:hover .tl-body h3 { transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tl-item:hover .tl-body h3 { transform: none; }
+}
