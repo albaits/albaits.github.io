@@ -1086,3 +1086,9 @@ html[data-theme="light"] .legend i:nth-of-type(5) { background: #0F172A !importa
   html[data-theme="light"] body { background: #fff; }
   html[data-theme="light"] .paper-frame { background: none; border: 0; box-shadow: none; }
 }
+
+/* Very narrow phones (under 360px): keep the activity cards inside the screen */
+@media (max-width: 359px) {
+  .code-summary { grid-template-columns: minmax(0, 1fr); }
+  .code-summary > * { min-width: 0; }
+}
