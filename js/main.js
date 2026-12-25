@@ -196,27 +196,15 @@ const CERTS = {
 };
 
 /* --------------------------------------------------------------------------
-   2. ACTIVITY HEATMAP DATA — calendar year 2026, weeks start on Sunday.
-   Each string = one week, 7 digits Sun→Sat, level 0 (none) … 4 (intense).
-   [EDIT] Replace with your own study/coding log whenever you like.
+   2. GITHUB ACTIVITY — real commits to the public repo of this site.
+   The page asks GitHub for the latest commits. The snapshot below is only
+   used when GitHub cannot be reached.
    -------------------------------------------------------------------------- */
-const HEATMAP = {
-  start: '2025-12-28',
-  weeks: [
-    '0101332', '0122132', '0213031', '1132130', '0102231', '2222210', '1121222', '0121300',
-    '0102111', '1123212', '0221200', '0000021', '0001010', '0212110', '0122222', '0313311',
-    '0211131', '1211011', '0023222', '0322110', '1311220', '0102110', '1210211', '1312032',
-    '2331111', '1113220', '1203211', '0110210', '0022310', '0201122', '2123220', '0332231',
-    '2333231', '1234220', '2344323', '0233411', '0222021', '2230223', '3234111', '1300331',
-    '1322423', '0433332', '3442420', '0323211', '2123200', '2332231', '1423341', '0232203',
-    '3214333', '2423231', '0133210', '1200432'
-  ],
-  tasks: {
-    gap: ['Math & physics practice', 'Chemistry review', 'HTML/CSS/JS practice', 'Reading on materials science', 'English reading & writing'],
-    campus: ['Python practice', 'AutoCAD 2D drafting', 'Autodesk Fusion 3D modeling', 'Calculus problem set', 'Physics problem set', 'Materials science reading', 'Git & GitHub practice', 'Portfolio web development'],
-    teaching: ['ITS Mengajar lesson prep', 'Designing puzzle-based learning media'],
-    business: ['Business case research', 'Logistics scenario modeling']
-  }
+const ACTIVITY = {
+  repo: 'albaits/albaits.github.io',
+  firstWeek: '2026-11-29', // a Sunday, the week before the first commit
+  weeks: 52,
+  snapshot: { '2026-12-08': 4, '2026-12-24': 6, '2026-12-25': 12 }
 };
 
 /* --------------------------------------------------------------------------
@@ -738,69 +726,87 @@ function initGallery() {
   });
 }
 
+async function loadCommitDays() {
+  const key = 'albaits-commits';
+  try {
+    const saved = JSON.parse(window.sessionStorage.getItem(key) || 'null');
+    if (saved && Date.now() - saved.at < 1800000) return saved.days;
+  } catch (e) { /* storage blocked */ }
+  const dayKey = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jakarta', year: 'numeric', month: '2-digit', day: '2-digit' });
+  const days = {};
+  for (let page = 1; page <= 10; page++) {
+    const res = await fetch(`https://api.github.com/repos/${ACTIVITY.repo}/commits?per_page=100&page=${page}`);
+    if (!res.ok) throw new Error('GitHub ' + res.status);
+    const list = await res.json();
+    list.forEach((c) => { const k = dayKey.format(new Date(c.commit.author.date)); days[k] = (days[k] || 0) + 1; });
+    if (list.length < 100) break;
+  }
+  try { window.sessionStorage.setItem(key, JSON.stringify({ at: Date.now(), days })); } catch (e) { /* storage blocked */ }
+  return days;
+}
+
 function initHeatmap() {
   const host = $('[data-heatmap]');
-  if (!host || !HEATMAP.weeks.length) return;
+  if (!host) return;
   const grid = $('.heatmap__grid', host);
   const months = $('.heatmap__months', host);
   const summary = $('[data-heatmap-summary]');
   if (!grid || !months) return;
 
-  const start = new Date(HEATMAP.start + 'T00:00:00');
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
+  // starts at the first commit, then rolls forward once a full year has passed
+  let start = new Date(ACTIVITY.firstWeek + 'T00:00:00');
+  const rolling = new Date(today); rolling.setDate(today.getDate() - today.getDay() - (ACTIVITY.weeks - 1) * 7);
+  if (rolling > start) start = rolling;
+
   const cells = [];
-  let activeDays = 0;
-  let sessions = 0;
-  let lastMonth = -1;
-
-  // simple deterministic hash so tooltips stay stable between visits
-  const hash = (n) => { let x = (n + 1) * 2654435761 % 4294967296; x ^= x >>> 13; return Math.abs(x); };
-  const tasksFor = (date, level, i) => {
-    if (!level) return [];
-    const m = date.getMonth();
-    let pool = m >= 7 ? HEATMAP.tasks.campus.slice() : HEATMAP.tasks.gap.slice();
-    if (date >= new Date('2026-11-01T00:00:00')) pool = pool.concat(HEATMAP.tasks.teaching);
-    if (m >= 7 && m <= 9) pool = pool.concat(HEATMAP.tasks.business);
-    const picks = [];
-    for (let k = 0; k < Math.min(level, 3); k++) {
-      const t = pool[hash(i * 7 + k) % pool.length];
-      if (!picks.includes(t)) picks.push(t);
-    }
-    return picks;
-  };
-
   const frag = document.createDocumentFragment();
-  HEATMAP.weeks.forEach((week, w) => {
+  let lastMonth = -1;
+  for (let w = 0; w < ACTIVITY.weeks; w++) {
     for (let d = 0; d < 7; d++) {
       const i = w * 7 + d;
       const date = new Date(start); date.setDate(start.getDate() + i);
-      const level = parseInt(week.charAt(d), 10) || 0;
       const future = date > today;
       const cell = document.createElement('span');
       cell.className = 'hm-cell' + (future ? ' is-future' : '');
-      if (!future) cell.setAttribute('data-level', String(level));
       cell.setAttribute('data-i', String(i));
       frag.appendChild(cell);
       const label = `${dayNames[date.getDay()]}, ${date.getDate()} ${monthNames[date.getMonth()]} ${date.getFullYear()}`;
-      cells.push({ el: cell, date, level: future ? 0 : level, future, label, tasks: future ? [] : tasksFor(date, level, i) });
-      if (!future && level) { activeDays++; sessions += level; }
-    }
-    // month label above the week that contains the 1st of a month
-    for (let d = 0; d < 7; d++) {
-      const day = new Date(start); day.setDate(start.getDate() + w * 7 + d);
-      if (day.getDate() === 1 && day.getFullYear() === 2026 && day.getMonth() !== lastMonth) {
+      cells.push({ el: cell, date, key: iso(date), count: 0, future, label });
+      // month label above the week that contains the 1st of a month
+      if (date.getDate() === 1 && date.getMonth() !== lastMonth) {
         const span = document.createElement('span');
-        span.textContent = monthNames[day.getMonth()];
+        span.textContent = monthNames[date.getMonth()];
         span.style.gridColumn = String(w + 1);
         months.appendChild(span);
-        lastMonth = day.getMonth();
+        lastMonth = date.getMonth();
       }
     }
-  });
+  }
   grid.appendChild(frag);
-  if (summary) summary.textContent = `${activeDays} active days · ${sessions} logged sessions in 2026`;
+
+  const paint = (days) => {
+    cells.forEach((c) => {
+      if (c.future) return;
+      c.count = days[c.key] || 0;
+      c.el.setAttribute('data-level', String(c.count === 0 ? 0 : c.count < 3 ? 1 : c.count < 6 ? 2 : c.count < 10 ? 3 : 4));
+    });
+    const total = Object.values(days).reduce((a, b) => a + b, 0);
+    if (summary) summary.textContent = `${plural(total, 'commit')} on ${plural(Object.keys(days).length, 'day')}`;
+    const stat = $('[data-commit-count]');
+    if (stat) {
+      stat.setAttribute('data-count', String(total));
+      stat.textContent = String(total);
+      window.setTimeout(() => { stat.textContent = String(total); }, 2600); // after the count-up animation
+    }
+  };
+  paint(ACTIVITY.snapshot);
+  if (window.fetch) loadCommitDays().then(paint).catch(() => { /* offline or rate-limited: keep the snapshot */ });
 
   // tooltip
   const tip = document.createElement('div');
@@ -817,8 +823,7 @@ function initHeatmap() {
     activeIndex = i;
     let body;
     if (c.future) body = '<span>Upcoming day</span>';
-    else if (!c.level) body = '<span>No activity logged</span>';
-    else body = `<span>${c.level} focus session${c.level > 1 ? 's' : ''}</span><ul>${c.tasks.map((t) => `<li>${escapeHTML(t)}</li>`).join('')}</ul>`;
+    else body = `<span>${c.count ? plural(c.count, 'commit') : 'No commits'}</span>`;
     tip.innerHTML = `<strong>${escapeHTML(c.label)}</strong>${body}`;
     const r = c.el.getBoundingClientRect();
     tip.classList.add('is-visible');
@@ -829,7 +834,7 @@ function initHeatmap() {
     if (top < 8) top = r.bottom + 10;
     tip.style.left = left + 'px';
     tip.style.top = top + 'px';
-    host.setAttribute('aria-label', `Activity heatmap. ${c.label}: ${c.future ? 'upcoming' : c.level ? c.level + ' sessions — ' + c.tasks.join(', ') : 'no activity'}`);
+    host.setAttribute('aria-label', `Activity heatmap. ${c.label}: ${c.future ? 'upcoming' : c.count ? plural(c.count, 'commit') : 'no commits'}`);
   };
   const hide = () => {
     tip.classList.remove('is-visible');
