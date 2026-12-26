@@ -1126,3 +1126,19 @@ html[data-theme="light"] .legend i:nth-of-type(5) { background: #0F172A !importa
 @media (prefers-reduced-motion: reduce) {
   .tl-item:hover .tl-body h3 { transform: none; }
 }
+
+/* Featured web apps at the top of My Recent Works */
+.apps-title { display: flex; align-items: center; gap: 16px; margin: 0 0 22px; font-size: 18px; font-weight: 700; }
+.apps-title::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--border-metallic-hover), transparent); }
+.apps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; margin-bottom: 60px; }
+.app-card { border-color: var(--border-metallic-hover); color: inherit; }
+.app-card .work-card__title { font-size: 25px; }
+.app-card .work-card__summary { font-size: 15.5px; }
+.app-card .work-card__body { padding: 26px 26px 28px; }
+.app-card .work-card__badge { left: auto; right: 14px; top: auto; bottom: 14px; }
+.app-card__live::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: #22C55E; vertical-align: 1px; }
+@media (max-width: 700px) {
+  .apps-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-bottom: 46px; }
+  .app-card .work-card__title { font-size: 22px; }
+  .app-card .work-card__body { padding: 20px 20px 22px; }
+}
