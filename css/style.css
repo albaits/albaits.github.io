@@ -1130,7 +1130,7 @@ html[data-theme="light"] .legend i:nth-of-type(5) { background: #0F172A !importa
 /* Featured web apps at the top of My Recent Works */
 .apps-title { display: flex; align-items: center; gap: 16px; margin: 0 0 22px; font-size: 18px; font-weight: 700; }
 .apps-title::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--border-metallic-hover), transparent); }
-.apps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; margin-bottom: 60px; }
+.apps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 26px; margin-bottom: 60px; }
 .app-card { border-color: var(--border-metallic-hover); color: inherit; }
 .app-card .work-card__title { font-size: 25px; }
 .app-card .work-card__summary { font-size: 15.5px; }
