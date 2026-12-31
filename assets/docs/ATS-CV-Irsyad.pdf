@@ -62,7 +62,7 @@ endobj
 endobj
 11 0 obj
 <<
-/Length 10997
+/Length 10960
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -231,7 +231,7 @@ q
 q
 BT 1 0 0 1 4 13.7 Tm /F1 10 Tf 12 TL .066667 .094118 .152941 rg (\177) Tj ET
 .066667 .094118 .152941 rg
-BT 1 0 0 1 14 13.7 Tm /F1 9.5 Tf 11.6 TL -0.027767 Tw (Top 10 Finalist at SPE SC ITS Petroleum 2026 \(Petroleague\) National Business Case Competition with Team KDM) Tj T* 0 Tw (vs ZEUS, hybrid maritime\226air spare-parts logistics for PT United Tractors Tbk.) Tj T* ET
+BT 1 0 0 1 14 13.7 Tm /F1 9.5 Tf 11.6 TL (Finalist in the Business Case Competition at Petroleague 2026 \(SPE ITS SC\) with Team KDM vs ZEUS, hybrid) Tj T* (maritime\226air spare-parts logistics for PT United Tractors Tbk.) Tj T* ET
 Q
 Q
 q
@@ -520,5 +520,5 @@ trailer
 /Size 12
 >>
 startxref
-12546
+12509
 %%EOF
