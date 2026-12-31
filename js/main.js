@@ -94,12 +94,12 @@ const WORKS = {
   logistics: {
     image: './assets/images/work-logistics.svg',
     category: 'Business Case',
-    badge: 'Top 10 Finalist · Petroleague 2026',
+    badge: 'Finalist · Petroleague 2026',
     title: 'PT United Tractors Hybrid Maritime–Air Spare Parts Logistics',
-    subtitle: 'SPE SC ITS Petroleum 2026 (Petroleague) · National Business Case Competition',
-    overview: 'A business case on how PT United Tractors Tbk distributes spare parts across Indonesia. Team KDM vs ZEUS, three Materials & Metallurgical Engineering students from ITS, proposed a hybrid maritime–air logistics strategy for 2027–2031, benchmarked against a 2026 baseline, and reached the national Top 10.',
+    subtitle: 'Business Case Competition · organized by SPE ITS SC',
+    overview: 'A business case on how PT United Tractors Tbk distributes spare parts across Indonesia. Team KDM vs ZEUS, three Materials & Metallurgical Engineering students from ITS, proposed a hybrid maritime–air logistics strategy for 2027–2031, benchmarked against a 2026 baseline, and reached the final.',
     facts: [
-      ['Result', 'Top 10 Finalist'],
+      ['Result', 'Finalist'],
       ['Team', 'KDM vs ZEUS · 3 DTMM ITS students'],
       ['Case', 'PT United Tractors Tbk · spare-parts distribution'],
       ['Horizon', '2027–2031 vs 2026 baseline']
@@ -141,10 +141,10 @@ const CERTS = {
   petroleague: {
     image: './assets/images/cert-petroleague.jpg',
     original: './assets/images/cert-petroleague.jpg',
-    title: 'SPE SC ITS Petroleum 2026 · Top 10 Finalist',
-    org: 'National Business Case Competition (Petroleague) · Team KDM vs ZEUS',
+    title: 'Petroleague 2026 · Finalist',
+    org: 'Business Case Competition · Team KDM vs ZEUS',
     facts: [
-      ['Result', 'Top 10 Finalist'],
+      ['Result', 'Finalist'],
       ['Team', 'KDM vs ZEUS · 3 DTMM ITS students'],
       ['Case', 'PT United Tractors Tbk spare-parts logistics'],
       ['Date', '5 December 2026'],
