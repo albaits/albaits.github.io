@@ -139,17 +139,18 @@ const CERTS = {
     text: 'Awarded for the invention “Air Contamination Filter Device using Natural Adsorbent Trembesi Leaf and Egg Shell to Reduce Carbon Monoxide (CO) and Carbon Dioxide (CO2) Caused by Vehicle Exhaust”.'
   },
   petroleague: {
-    image: './assets/images/cert-placeholder.svg',
-    original: '',
+    image: './assets/images/cert-petroleague.jpg',
+    original: './assets/images/cert-petroleague.jpg',
     title: 'SPE SC ITS Petroleum 2026 · Top 10 Finalist',
     org: 'National Business Case Competition (Petroleague) · Team KDM vs ZEUS',
     facts: [
       ['Result', 'Top 10 Finalist'],
       ['Team', 'KDM vs ZEUS · 3 DTMM ITS students'],
-      ['Case', 'PT United Tractors Tbk spare-parts logistics']
+      ['Case', 'PT United Tractors Tbk spare-parts logistics'],
+      ['Date', '5 December 2026'],
+      ['Organizer', 'Department of Competition Development, SPE ITS SC']
     ],
-    text: 'Hybrid maritime–air spare-parts logistics strategy for PT United Tractors Tbk (2027–2031 vs a 2026 baseline).',
-    pending: true
+    text: 'Hybrid maritime–air spare-parts logistics strategy for PT United Tractors Tbk (2027–2031 vs a 2026 baseline).'
   },
   medspin: {
     image: './assets/images/cert-medspin.jpg',
